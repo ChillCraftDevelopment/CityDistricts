@@ -1,6 +1,7 @@
 {
-    "pack":{
-        "pack_format": 61,
-        "description": "Create RPG-Like City District titles!"
+    "pack": {
+        "description": "Create RPG-Like City District titles!",
+        "min_format": [129, 0],
+        "max_format": [129, 0]
     }
 }
